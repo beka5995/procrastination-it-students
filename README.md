@@ -173,7 +173,7 @@ For a manual check, open [exam.json](results/exam.json). Compare `table` with th
 | `requirements-exam.txt` or `run_all.py` is missing | Open the folder containing both files. Check that the final project has been extracted. |
 | `ModuleNotFoundError` | Use the same virtual environment executable for installation and execution. |
 | A validation check fails | Compare the raw file with the archived version and confirm the pinned package versions. Keep the failure visible until its cause is understood. |
-| The paper shows different results | Use [P356_IEEE.pdf](paper/IEEE_Bekzhan_Nursultan.pdf). The older Task 4 PDF and Task 3 notebook document earlier stages. |
+| The paper shows different results | Use [IEEE_Bekzhan_Nursultan.pdf](paper/IEEE_Bekzhan_Nursultan.pdf). The older Task 4 PDF and Task 3 notebook document earlier stages. |
 
 ## Limitations and next steps
 
