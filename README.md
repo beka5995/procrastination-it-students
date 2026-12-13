@@ -3,7 +3,7 @@
 
 **Mashat Bekzhan and Nursultan Sultan** · Narxoz University · Research Methods · SCOM3001-ENG-9 · Paper P356
 
-[Read the four-page IEEE paper](paper/P356_IEEE.pdf) · [Inspect the data](data/raw/test_run.jsonl) · [Check the statistics](results/exam.json) · [Review individual pairs](results/pairs.csv)
+[Read the four-page IEEE paper](paper/IEEE_Bekzhan_Nursultan.pdf) · [Inspect the data](data/raw/test_run.jsonl) · [Check the statistics](results/exam.json) · [Review individual pairs](results/pairs.csv)
 
 When a student leaves the code editor, they might be checking documentation or answering an unrelated message. A window change alone cannot tell us which happened. We designed a study to separate those activities and built a Python program to compare cognitive load during focused and interrupted programming.
 
@@ -173,7 +173,7 @@ For a manual check, open [exam.json](results/exam.json). Compare `table` with th
 | `requirements-exam.txt` or `run_all.py` is missing | Open the folder containing both files. Check that the final project has been extracted. |
 | `ModuleNotFoundError` | Use the same virtual environment executable for installation and execution. |
 | A validation check fails | Compare the raw file with the archived version and confirm the pinned package versions. Keep the failure visible until its cause is understood. |
-| The paper shows different results | Use [P356_IEEE.pdf](paper/P356_IEEE.pdf). The older Task 4 PDF and Task 3 notebook document earlier stages. |
+| The paper shows different results | Use [P356_IEEE.pdf](paper/IEEE_Bekzhan_Nursultan.pdf). The older Task 4 PDF and Task 3 notebook document earlier stages. |
 
 ## Limitations and next steps
 
