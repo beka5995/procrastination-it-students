@@ -13,7 +13,7 @@ When a student leaves the code editor, they might be checking documentation or a
 
 | To review | Open |
 |---|---|
-| Research design, numbered equations and questionnaire | [Final paper and protocol appendix](paper/P356_IEEE.pdf) |
+| Research design, numbered equations and questionnaire | [Final paper and protocol appendix](paper/IEEE_Bekzhan_Nursultan.pdf) |
 | Installation and execution | [Run in VS Code](#run-in-vs-code) |
 | Input fields and selection rules | [Data and sample sizes](#data-and-sample-sizes) |
 | Meaning of each chart | [Figures](#figures) |
