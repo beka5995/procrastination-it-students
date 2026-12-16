@@ -184,3 +184,5 @@ The SHA-256 digest identifies the workbook copy. A match supports data consisten
 Students reported similar frequencies across the six distractions. The weak positive associations between distraction, effort and delay moved close to zero when we changed one inclusion rule. **The survey does not establish that switching causes academic delay.** A difficult assignment could affect both effort and the decision to start late.
 
 A follow-up study could confirm consent separately, test the questionnaire wording and define response checks before recruitment. Each student could then complete two comparable programming tasks, one with alerts and one without. Varying task order and recording actual start times would help separate perceived effort from observed delay.
+
+The source code is licensed under the MIT License. The research dataset is not covered by the software license. Only de-identified survey responses may be shared, subject to participant consent and research ethics requirements.
