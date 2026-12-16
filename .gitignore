@@ -1,37 +1,19 @@
-# Python
 .venv/
 venv/
 __pycache__/
 *.py[cod]
-
-# Jupyter
 .ipynb_checkpoints/
-
-# OS / editors
+.env
+*.key
+*.pem
+*.log
+*.xlsx
+*.xls
+*.csv
+!evidence/excel_summary.csv
+*.zip
+private/
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
-
-# Secrets and local settings
-.env
-*.key
-*.pem
-
-# Logs / runtime
-*.log
-logs/
-
-# Real/private participant data must stay local
-data/private/
-data/raw_real/
-data/processed_real/
-
-# Ignore arbitrary raw dumps, but keep the small Task 3 pilot file
-data/raw/*
-!data/raw/README.md
-!data/raw/test_run.jsonl
-
-# Keep only the aggregated Task 3 summary in public processed data
-data/processed/*
-!data/processed/metrics_summary.csv
