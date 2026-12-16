@@ -14,11 +14,11 @@ The screenshot shows aggregate counts. The spreadsheet contains 523 response row
 
 From the repository root, run the following locally with the original workbook outside the repository.
 
-    python survey/verify_export.py "path/to/export.xlsx"
+    python analysis/verify_export.py "path/to/export.xlsx"
 
 The script compares the three summary counts and regenerates the grouped analysis inputs in a temporary directory. A SHA-256 digest identifies the exact workbook checked. Saving the spreadsheet again may change the digest without changing responses.
 
 Original workbook SHA-256
 `14c3cfa517f32c0bf5edf0435d2eec8fe961df72516c815cf61c024600be5544`
 
-The public analysis uses grouped counts. Run `python survey/run_all.py` from the repository root to regenerate the statistics and charts without the workbook.
+The public analysis uses grouped counts. Run `python run_all.py` from the repository root to regenerate the statistics and charts without the workbook.
