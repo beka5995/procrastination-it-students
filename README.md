@@ -3,8 +3,7 @@
 **Mashat Bekzhan and Nursultan Sultan**  
 Narxoz University · Research Methods
 
-[Research paper](publication/Survey_Paper.pdf) · [Slides](publication/Survey_Pitch.pdf) · [PowerPoint](publication/Survey_Pitch.pptx) · [Survey source and verification](evidence/README.md)
-
+[Research paper](publication/Survey_Paper.pdf) · [Survey source and verification](evidence/README.md)
 We examined digital distractions during programming, mental load and academic delay using 523 Google Forms submissions. We compared six activities and checked how the associations changed when we set aside uniform response patterns.
 
 ## Findings
